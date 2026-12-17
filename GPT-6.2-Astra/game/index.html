@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#101211" />
+    <title>NULLLINIE — Einsatzzentrale</title>
+    <link rel="icon" href="./assets/art/sign.svg" type="image/svg+xml" />
+    <link rel="preload" href="./assets/fonts/display.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" as="image" href="./assets/art/nullkanal.webp" />
+    <link rel="stylesheet" href="./style.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "/node_modules/three/build/three.module.js",
+          "three/addons/": "/node_modules/three/examples/jsm/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="home">
+      <header class="topbar">
+        <button class="brand" data-action="home" aria-label="NullLinie, Hauptmenü">
+          <span data-logo></span><b>NULLLINIE</b>
+        </button>
+        <nav aria-label="Hauptnavigation">
+          <button class="navlink active" data-action="home">Zentrale</button>
+          <button class="navlink" data-action="arsenal">Arsenal</button>
+          <button class="navlink" data-action="guide">Feldhandbuch</button>
+        </nav>
+        <div class="toptools">
+          <span class="status"><i></i>System bereit</span><span class="rule"></span
+          ><button
+            class="iconbutton"
+            data-action="mute"
+            aria-label="Ton umschalten"
+            title="Ton umschalten"
+            data-icon="sound"
+          ></button
+          ><button
+            class="iconbutton"
+            data-action="settings"
+            aria-label="Einstellungen"
+            title="Einstellungen"
+            data-icon="sliders"
+          ></button>
+        </div>
+      </header>
+      <main class="lobby">
+        <section class="hero" aria-labelledby="gametitle">
+          <div class="heroart"></div>
+          <div class="heroshade"></div>
+          <span class="crop tl"></span><span class="crop br"></span>
+          <div class="hero-copy">
+            <div class="banner-label"><i class="slashbars"></i> TAKTISCHE DUELLARENA</div>
+            <h1 id="gametitle">NULLLINIE</h1>
+            <div class="hero-meta">
+              <span><i data-icon="duel"></i> 1 GEGEN 1</span><i></i
+              ><span><i data-icon="time"></i> 10–15 MIN.</span>
+            </div>
+            <p>Beherrsche den Nullkanal. Durchbrich die Defense Nodes und zerstöre den feindlichen Core.</p>
+            <button class="primary launch" data-action="match">
+              <i data-icon="play"></i>Duell starten<i class="right-arrow" data-icon="arrow"></i>
+            </button>
+          </div>
+          <div class="sector-tag"><i class="crosshair"></i> SEKTOR 07 <b>/</b> NULLKANAL</div>
+        </section>
+        <div class="section-heading">
+          <i class="slashbars"></i>
+          <h2>Einsatzvorbereitung</h2>
+          <span></span>
+        </div>
+        <section class="preparation" aria-label="Einsatzvorbereitung">
+          <button class="prep-card" data-action="practice">
+            <div class="card-art training"></div>
+            <div class="card-body">
+              <small>SIMULATION</small>
+              <h3>Trainingsareal</h3>
+              <p>Programs testen und Drones rufen.</p>
+            </div>
+            <i data-icon="diagonal"></i>
+          </button>
+          <button class="prep-card" data-action="arsenal">
+            <div class="card-art arsenal"></div>
+            <div class="card-body">
+              <small>AUSRÜSTUNG</small>
+              <h3>Arsenal</h3>
+              <p>Alle Programs und Augments.</p>
+            </div>
+            <i data-icon="diagonal"></i>
+          </button>
+          <button class="prep-card map-card" data-action="map">
+            <div class="card-body">
+              <small>SEKTORKARTE</small>
+              <h3>Nullkanal</h3>
+            </div>
+            <div class="map-art"></div>
+            <i data-icon="diagonal"></i>
+          </button>
+        </section>
+      </main>
+      <footer>
+        <span><i class="status-dot"></i> LOKALER BETRIEB</span
+        ><span class="footer-right">NULLLINIE <b>//</b> V1.0</span>
+      </footer>
+    </div>
+    <div id="gameview" hidden>
+      <canvas id="arena" aria-label="Duellarena, Rechtsklick zum Bewegen und Angreifen"></canvas>
+      <div id="hud"></div>
+      <div id="notices" aria-live="polite"></div>
+      <div id="recap"></div>
+    </div>
+    <div id="overlay" hidden></div>
+    <div id="tip" role="tooltip" hidden></div>
+    <div id="toast" role="status" hidden></div>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

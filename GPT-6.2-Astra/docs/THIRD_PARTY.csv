@@ -1,0 +1,10 @@
+name,version,source_url,license,use
+three,0.187.0,https://www.npmjs.com/package/three,MIT,Local WebGL renderer
+@fontsource/barlow,5.3.0,https://www.npmjs.com/package/@fontsource/barlow,OFL-1.1,Body and interface
+@fontsource/barlow-condensed,5.3.0,https://www.npmjs.com/package/@fontsource/barlow-condensed,OFL-1.1,Title and headings
+@fontsource/ibm-plex-mono,5.3.0,https://www.npmjs.com/package/@fontsource/ibm-plex-mono,OFL-1.1,Instrument labels and numbers
+playwright-core,1.65.1,https://www.npmjs.com/package/playwright-core,Apache-2.0,Workspace browser verification only
+NumPy,2.4.4,https://numpy.org/,BSD-3-Clause,Workspace offline sound synthesis
+FFmpeg,8.1.3,https://ffmpeg.org/,GPL-3.0-or-later,Host media processing and verification executable
+Prettier,3.8.1,https://www.npmjs.com/package/prettier/v/3.8.1,MIT,Development source formatting
+OpenAI Whisper,20250625,https://github.com/openai/whisper,MIT,Workspace verification of rendered German audio using the supplied large-v3-turbo cache

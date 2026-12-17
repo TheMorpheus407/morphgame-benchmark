@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NAHT</title>
+  <meta name="description" content="NAHT – ein 1v1-Cyberpunk-MOBA auf einem Datenkanal.">
+  <link rel="icon" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles/main.css">
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "./vendor/three/three.module.js",
+      "three/addons/": "./vendor/three/addons/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <canvas id="view" tabindex="-1"></canvas>
+  <div id="ui"></div>
+  <noscript><p class="noscript">NAHT benötigt JavaScript und WebGL 2.</p></noscript>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

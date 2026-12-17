@@ -1,0 +1,10 @@
+name,version,source_url,license,usage
+three,0.174.0,https://www.npmjs.com/package/three,MIT,3D WebGL2 rendering engine and GLTFLoader/SkeletonUtils
+@fontsource/orbitron,5.3.0,https://www.npmjs.com/package/@fontsource/orbitron,OFL-1.1,Self-hosted display font for cyberpunk HUD headings
+@fontsource/rajdhani,5.3.0,https://www.npmjs.com/package/@fontsource/rajdhani,OFL-1.1,Self-hosted primary UI font for German interface text
+@fontsource/jetbrains-mono,5.3.0,https://www.npmjs.com/package/@fontsource/jetbrains-mono,OFL-1.1,Self-hosted monospace font for timers/stats/damage numbers
+vite,6.4.6,https://www.npmjs.com/package/vite,MIT,Frontend build tool and bundler (dev/build only)
+typescript,5.9.3,https://www.npmjs.com/package/typescript,Apache-2.0,Static type checker and compiler (dev/build only)
+@types/three,0.174.0,https://www.npmjs.com/package/@types/three,MIT,TypeScript definitions for Three.js (dev/build only)
+@types/node,22.13.10,https://www.npmjs.com/package/@types/node,MIT,TypeScript definitions for Node.js (dev/build only)
+playwright-core,1.65.1,https://www.npmjs.com/package/playwright-core,Apache-2.0,Headless Chromium verification and performance test harness (dev/QA only)

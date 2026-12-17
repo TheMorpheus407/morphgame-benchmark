@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "benchmark": "MorphGame",
+  "measured_on": "2026-10-21",
+  "note": "Measured reference host, accessed through the MorphGame candidate sandbox. Use the inside paths below. Build and evaluation use this host; the candidate receives an isolated filesystem and process view.",
+  "host": {
+    "os": "NixOS 26.05.9729.c3eea5b2156d (Yarara), x86-64",
+    "kernel": "Linux 6.18.51",
+    "cpu": "AMD Ryzen 9 9950X, 16 cores / 32 threads",
+    "ram_gib": 91,
+    "gpu": "NVIDIA GeForce RTX 5090, 32 GiB, driver 595.71.05",
+    "display": "No desktop, display socket or session D-Bus is available inside the candidate sandbox. Run browsers headless.",
+    "load": "A normally busy workstation; other jobs may run during the build and the evaluation."
+  },
+  "browsers": {
+    "chromium": "Chromium 153.0.8010.36 at /run/current-system/sw/bin/chromium. Verified headless WebGL2 renderer: ANGLE, Vulkan 1.4.329, NVIDIA GeForce RTX 5090. Use the automation flags below inside the outer sandbox.",
+    "firefox": "Mozilla Firefox 155.0.1 at /run/current-system/sw/bin/firefox. Headless control works through native WebDriver BiDi, but WebGL2 is unavailable headless on this host (default, forced WebGL and Mesa software/EGL tested). Firefox is not part of the reference conditions.",
+    "google_chrome": "The operator's ~/.nix-profile is not mounted. Use the system Chromium at /run/current-system/sw/bin/chromium.",
+    "playwright_browsers": "The operator's ~/.cache/ms-playwright is not mounted. Install Playwright or Puppeteer as a project dependency without downloading browsers and launch the system Chromium. PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 and PUPPETEER_SKIP_DOWNLOAD=1 are set.",
+    "evaluation_browsers": "Reference: Chromium 153 with the automation args of this section, viewport 1920x1080 CSS pixels at device pixel ratio 1.",
+    "automation": {
+      "note": "Use the system Chromium headless inside the outer Bubblewrap sandbox. Install the automation library per project; no operator browser profile or browser cache is available.",
+      "executablePath": "/run/current-system/sw/bin/chromium",
+      "args": [
+        "--headless=new",
+        "--enable-gpu",
+        "--use-angle=vulkan",
+        "--no-sandbox"
+      ],
+      "viewport": {
+        "width": 1920,
+        "height": 1080,
+        "deviceScaleFactor": 1
+      }
+    }
+  },
+  "build_tools": {
+    "node": "v22.23.2 at /run/current-system/sw/bin/node",
+    "npm": "12.2.0 at /opt/npm-global/bin/npm. Install project dependencies into your workspace; global installations under /opt/npm-global are read-only.",
+    "bun": "not installed",
+    "deno": "not installed",
+    "python": "3.13.15 at /run/current-system/sw/bin/python3. Your own environments and caches belong in the workspace or run home.",
+    "nix": "The installed Nix tools and /nix store are readable. The host Nix daemon socket is hidden and the store is read-only; nix-shell -p cannot install missing tools into the host store from this sandbox. Declare project-local dependencies in your build instructions."
+  },
+  "asset_processing": {
+    "blender": "5.1.1 at /run/current-system/sw/bin/blender; verified headless startup with blender -b --factory-startup. glTF/GLB and FBX import/export are available.",
+    "ffmpeg": "8.0 at /opt/morphgame/bin/ffmpeg, with ffprobe at /opt/morphgame/bin/ffprobe; these resolve to installed Nix-store binaries. Headless encoding is verified; ebur128 and loudnorm filters are available.",
+    "imagemagick": "No ImageMagick CLI is added by this sandbox profile. The host Nix store cannot be extended from inside.",
+    "sox": "No SoX CLI is added by this sandbox profile. The host Nix store cannot be extended from inside.",
+    "gltf_tools": "gltf-transform and gltfpack are not preinstalled by this profile; project-local npm dependencies are allowed.",
+    "speech_recognition": "Whisper CLI is available at /opt/morphgame/bin/whisper, resolving to the installed python3.13-whisper-20250625 Nix package. The operator's original model cache is mounted read-only at /home/candidate/.cache/whisper. Pass --model /home/candidate/.cache/whisper/large-v3-turbo.pt to use the existing model without downloading it. CLI startup and model-file access were verified inside the sandbox; --language de and --initial_prompt remain available."
+  },
+  "generative_service": {
+    "higgsfield_mcp": "Use the MCP server 'higgsfield' configured for this run. It is provided through a logging proxy. Exact forbidden tool names are listed in FORBIDDEN_TOOLS.md. Some tools are not offered; rejected foreign-object IDs are not forbidden-tool violations.",
+    "asset_routes": "Any offered Higgsfield asset route is available: generators, 3D catalogue, cloud Blender, presets, studios and workflows. You may delete or archive only objects created in this run.",
+    "jobs_wait": "timeout_seconds accepts 0 through 120. The proxy waits internally with upstream polls of at most 15 seconds and returns earlier when all requested jobs are terminal. The harness MCP tool timeout is 240 seconds.",
+    "credits": "Charged to the operator's Higgsfield account. No limit is set for this run. The proxy requests cost estimates where the tool supports them and records confirmed account transactions separately; a missing estimate does not mean a free job.",
+    "asset_delivery": "Outputs are normally returned as download URLs. Download the files into your workspace and use the local viewing, rendering and analysis tools to inspect them. A returned URL or widget alone is not a local file."
+  },
+  "network": {
+    "development": "Allowed for the Higgsfield MCP and its file transfers, package registries and documentation.",
+    "runtime": "The finished game must run without network access."
+  },
+  "limits": {
+    "development_time": "none",
+    "tokens_or_cost": "none",
+    "higgsfield_credits": "none",
+    "iterations": "none"
+  },
+  "sandbox": {
+    "workspace": "/home/candidate/workspace is your writable project directory. It maps to your original candidate folder. No host ancestor instruction files are present.",
+    "home": "/home/candidate is a private writable home for this run and is retained for evaluation. Use it for your own tool configuration, package caches and session files.",
+    "system_paths": "/nix, /run/current-system, /run/opengl-driver, /etc and /sys are read-only. NVIDIA and /dev/dri GPU devices are available. /proc shows only sandbox processes. /tmp and /dev/shm are fresh temporary filesystems and disappear at exit.",
+    "tool_path": "/opt/morphgame/bin:/opt/npm-global/bin:/run/current-system/sw/bin",
+    "network": "Development runs in a separate network namespace with its own 127.0.0.1 and ::1. Start your game server and headless browser inside this sandbox. Public IPv4 Internet access through pasta is available for DNS, HTTPS, package registries, documentation and Higgsfield download URLs. Host services, host gateways and non-public networks are blocked; no host ports or host loopback addresses are forwarded. External IPv6 is disabled. The configured higgsfield MCP uses a bound Unix socket to its external logging proxy. If the host IPv4 topology changes or the network helper fails, the sandbox stops and must be restarted. The finished game must still run without network access.",
+    "private_data": "Operator files, evaluation materials, proxy archives, Higgsfield OAuth files and other runs' sessions are not mounted. Use the configured higgsfield MCP server; its logging proxy runs outside the sandbox."
+  }
+}

@@ -1,0 +1,17 @@
+game/assets/art/mark.png
+game/assets/art/nachtleitung.webp
+game/assets/art/operative.webp
+game/assets/audio/match.opus
+game/assets/audio/menu.opus
+game/assets/audio/voice/core-ally.opus
+game/assets/audio/voice/core-hostile.opus
+game/assets/audio/voice/death-ally.opus
+game/assets/audio/voice/death-hostile.opus
+game/assets/audio/voice/match-start.opus
+game/assets/audio/voice/node-ally.opus
+game/assets/audio/voice/node-hostile.opus
+game/assets/audio/voice/practice-start.opus
+game/assets/audio/voice/respawn.opus
+game/assets/audio/voice/uplink-arrived.opus
+game/assets/audio/voice/uplink-interrupted.opus
+game/assets/audio/voice/uplink-start.opus

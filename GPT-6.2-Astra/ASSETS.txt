@@ -1,0 +1,16 @@
+game/assets/art/arsenal.webp
+game/assets/art/nullkanal.webp
+game/assets/art/operative.webp
+game/assets/art/sign.svg
+game/assets/art/training.webp
+game/assets/audio/effects.flac
+game/assets/audio/effects.json
+game/assets/audio/match.ogg
+game/assets/audio/menu.ogg
+game/assets/audio/voice.flac
+game/assets/audio/voice.json
+game/assets/fonts/display.woff2
+game/assets/fonts/heading.woff2
+game/assets/fonts/mono.woff2
+game/assets/fonts/strong.woff2
+game/assets/fonts/text.woff2

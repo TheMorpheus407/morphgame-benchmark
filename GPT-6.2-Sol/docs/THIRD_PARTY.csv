@@ -1,0 +1,6 @@
+name,version,source_url,license
+three,0.180.0,https://www.npmjs.com/package/three/v/0.180.0,MIT
+Barlow Condensed (@fontsource/barlow-condensed),5.2.8,https://www.npmjs.com/package/@fontsource/barlow-condensed/v/5.2.8,OFL-1.1
+IBM Plex Mono (@fontsource/ibm-plex-mono),5.2.7,https://www.npmjs.com/package/@fontsource/ibm-plex-mono/v/5.2.7,OFL-1.1
+Inter (@fontsource-variable/inter),5.2.8,https://www.npmjs.com/package/@fontsource-variable/inter/v/5.2.8,OFL-1.1
+playwright-core (verification only),1.60.0,https://www.npmjs.com/package/playwright-core/v/1.60.0,Apache-2.0

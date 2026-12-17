@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NACHTSTROM • Sektor 07</title>
+  <link rel="icon" href="assets/bolt.webp">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preload" href="assets/nachtstrom.webp" as="image">
+  <script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+</head>
+<body>
+  <main id="menu">
+    <div id="cover"></div><div class="drizzle"></div>
+    <div class="menu-inside">
+      <div class="district" data-badge><span>SEKTOR 07</span><i></i> HOCHTRASSE</div>
+      <section>
+        <div id="title"></div>
+        <div class="subtitle"><b></b> Duell um das Stromnetz <b></b></div>
+        <nav>
+          <button class="btn primary" data-do="match"><i data-icon="start"></i>Duell starten <i data-icon="next"></i></button>
+          <button class="btn" data-do="practice"><i data-icon="practice"></i>Training<i data-icon="next"></i></button>
+          <button class="btn" data-do="guide"><i data-icon="guide"></i>Spielanleitung<i data-icon="next"></i></button>
+          <button class="btn" data-do="settings"><i data-icon="settings"></i>Einstellungen<i data-icon="next"></i></button>
+        </nav>
+      </section>
+      <div class="status"><i></i> SYSTEM BEREIT <span> // </span> LOKAL <span class="bars"></span></div>
+    </div>
+    <div class="portrait-credit"><span>07</span><div>OPERATIVE<strong>NYX</strong></div></div>
+  </main>
+
+  <div id="play" hidden>
+    <canvas id="world"></canvas>
+    <div id="hud" class="scale">
+      <div id="timeline">
+        <div id="clock"></div>
+        <canvas id="map" width="1040" height="120" title="Linksklick • Kamera bewegen   /   Rechtsklick • Bewegen oder angreifen"></canvas>
+        <div id="wave"></div>
+      </div>
+      <div id="corner">
+        <button data-do="guide" title="Spielanleitung  (H)" aria-label="Spielanleitung"><i data-icon="guide"></i>H</button>
+        <button data-do="pause" title="Pause  (Esc)" aria-label="Pause"><i data-icon="pause"></i>Esc</button>
+      </div>
+      <div id="training">
+        <div class="over">Trainingsnetz</div>
+        <button data-do="guard">+ Drone <em>Nahkampf</em></button>
+        <button data-do="dart">+ Drone <em>Fernkampf</em></button>
+        <button data-do="ally">+ Drone <em>Verbündet</em></button>
+        <button data-do="clear">Feld räumen</button>
+        <button data-do="reset"><i data-icon="reset"></i>Zurücksetzen</button>
+        <button data-do="log"><i data-icon="download"></i>Protokoll</button>
+        <div id="last"></div>
+      </div>
+      <div id="announcement" hidden></div>
+      <div id="death" hidden></div>
+      <div id="hint"></div>
+      <div id="dock">
+        <div id="character">
+          <button id="portrait" data-do="stats" title="Werte  (C)" aria-label="Werte anzeigen"><span data-icon="stats"></span></button>
+          <div id="meters">
+            <div class="hero-name">Nyx <small>Operative</small></div>
+            <div id="hp" class="meter"><div></div><b></b></div>
+            <div id="bp" class="meter"><div></div><b></b></div>
+          </div>
+        </div>
+        <div id="slots"></div>
+        <button id="shopbutton" data-do="shop"><div><i data-icon="credits"></i><b id="money"></b></div><span>Laden <kbd>P</kbd></span></button>
+        <div id="stats" hidden></div>
+      </div>
+      <div id="track"></div>
+      <div id="tooltip" hidden></div>
+    </div>
+  </div>
+  <div id="shade" hidden></div>
+  <div id="modal" class="scale" hidden></div>
+  <div id="alert" hidden></div>
+  <script type="module" src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,556 @@
+{
+  "version": 1,
+  "currency": "Credits",
+  "startingCredits": 700,
+  "items": [
+    {
+      "id": "aug_integrity",
+      "type": "augment",
+      "name": "Vitalkern",
+      "stat": "integrity",
+      "icon": "aug_integrity",
+      "summary": "Erhöht die maximale Integrity.",
+      "tiers": [
+        {
+          "price": 350,
+          "value": 180,
+          "desc": "+180 Integrity"
+        },
+        {
+          "price": 500,
+          "value": 220,
+          "desc": "+220 Integrity"
+        },
+        {
+          "price": 700,
+          "value": 260,
+          "desc": "+260 Integrity"
+        }
+      ]
+    },
+    {
+      "id": "aug_regen",
+      "type": "augment",
+      "name": "Reparaturmatrix",
+      "stat": "integrityRegen",
+      "icon": "aug_regen",
+      "summary": "Stellt Integrity schneller wieder her.",
+      "tiers": [
+        {
+          "price": 300,
+          "value": 1.5,
+          "desc": "+1,5 Integrity pro Sekunde"
+        },
+        {
+          "price": 450,
+          "value": 2,
+          "desc": "+2,0 Integrity pro Sekunde"
+        },
+        {
+          "price": 650,
+          "value": 2.5,
+          "desc": "+2,5 Integrity pro Sekunde"
+        }
+      ]
+    },
+    {
+      "id": "aug_bandwidth",
+      "type": "augment",
+      "name": "Bandbreitenkern",
+      "stat": "bandwidth",
+      "icon": "aug_bandwidth",
+      "summary": "Erhöht die maximale Bandwidth für Programs.",
+      "tiers": [
+        {
+          "price": 300,
+          "value": 40,
+          "desc": "+40 Bandwidth"
+        },
+        {
+          "price": 450,
+          "value": 50,
+          "desc": "+50 Bandwidth"
+        },
+        {
+          "price": 600,
+          "value": 60,
+          "desc": "+60 Bandwidth"
+        }
+      ]
+    },
+    {
+      "id": "aug_bandwidth_regen",
+      "type": "augment",
+      "name": "Rückkopplung",
+      "stat": "bandwidthRegen",
+      "icon": "aug_bandwidth_regen",
+      "summary": "Lädt Bandwidth schneller nach.",
+      "tiers": [
+        {
+          "price": 300,
+          "value": 1.2,
+          "desc": "+1,2 Bandwidth pro Sekunde"
+        },
+        {
+          "price": 450,
+          "value": 1.6,
+          "desc": "+1,6 Bandwidth pro Sekunde"
+        },
+        {
+          "price": 650,
+          "value": 2,
+          "desc": "+2,0 Bandwidth pro Sekunde"
+        }
+      ]
+    },
+    {
+      "id": "aug_weapon",
+      "type": "augment",
+      "name": "Waffenverstärker",
+      "stat": "weaponPower",
+      "icon": "aug_weapon",
+      "summary": "Erhöht den Schaden der Grundangriffe (Kinetic).",
+      "tiers": [
+        {
+          "price": 400,
+          "value": 9,
+          "desc": "+9 Weapon Power"
+        },
+        {
+          "price": 600,
+          "value": 12,
+          "desc": "+12 Weapon Power"
+        },
+        {
+          "price": 850,
+          "value": 16,
+          "desc": "+16 Weapon Power"
+        }
+      ]
+    },
+    {
+      "id": "aug_compute",
+      "type": "augment",
+      "name": "Rechenkern",
+      "stat": "compute",
+      "icon": "aug_compute",
+      "summary": "Erhöht Schaden, Schilde und Heilung aller Programs (Tech).",
+      "tiers": [
+        {
+          "price": 450,
+          "value": 0.12,
+          "desc": "+12 % Compute"
+        },
+        {
+          "price": 650,
+          "value": 0.15,
+          "desc": "+15 % Compute"
+        },
+        {
+          "price": 900,
+          "value": 0.2,
+          "desc": "+20 % Compute"
+        }
+      ]
+    },
+    {
+      "id": "aug_plating",
+      "type": "augment",
+      "name": "Panzerplatte",
+      "stat": "plating",
+      "icon": "aug_plating",
+      "summary": "Verringert Kinetic-Schaden.",
+      "tiers": [
+        {
+          "price": 350,
+          "value": 14,
+          "desc": "+14 Plating"
+        },
+        {
+          "price": 500,
+          "value": 18,
+          "desc": "+18 Plating"
+        },
+        {
+          "price": 700,
+          "value": 24,
+          "desc": "+24 Plating"
+        }
+      ]
+    },
+    {
+      "id": "aug_firewall",
+      "type": "augment",
+      "name": "Firewall-Modul",
+      "stat": "firewall",
+      "icon": "aug_firewall",
+      "summary": "Verringert Tech-Schaden.",
+      "tiers": [
+        {
+          "price": 350,
+          "value": 14,
+          "desc": "+14 Firewall"
+        },
+        {
+          "price": 500,
+          "value": 18,
+          "desc": "+18 Firewall"
+        },
+        {
+          "price": 700,
+          "value": 24,
+          "desc": "+24 Firewall"
+        }
+      ]
+    },
+    {
+      "id": "aug_fire_rate",
+      "type": "augment",
+      "name": "Taktgeber",
+      "stat": "fireRate",
+      "icon": "aug_fire_rate",
+      "summary": "Erhöht die Fire Rate der Grundangriffe.",
+      "tiers": [
+        {
+          "price": 400,
+          "value": 0.15,
+          "desc": "+0,15 Fire Rate"
+        },
+        {
+          "price": 600,
+          "value": 0.18,
+          "desc": "+0,18 Fire Rate"
+        },
+        {
+          "price": 850,
+          "value": 0.24,
+          "desc": "+0,24 Fire Rate"
+        }
+      ]
+    },
+    {
+      "id": "aug_range",
+      "type": "augment",
+      "name": "Zieloptik",
+      "stat": "range",
+      "icon": "aug_range",
+      "summary": "Vergrößert die Reichweite der Grundangriffe.",
+      "tiers": [
+        {
+          "price": 350,
+          "value": 0.9,
+          "desc": "+0,9 m Reichweite"
+        },
+        {
+          "price": 500,
+          "value": 1,
+          "desc": "+1,0 m Reichweite"
+        },
+        {
+          "price": 700,
+          "value": 1.2,
+          "desc": "+1,2 m Reichweite"
+        }
+      ]
+    },
+    {
+      "id": "aug_mobility",
+      "type": "augment",
+      "name": "Servomotoren",
+      "stat": "moveSpeed",
+      "icon": "aug_mobility",
+      "summary": "Erhöht die Mobility.",
+      "tiers": [
+        {
+          "price": 300,
+          "value": 0.4,
+          "desc": "+0,4 Mobility"
+        },
+        {
+          "price": 450,
+          "value": 0.5,
+          "desc": "+0,5 Mobility"
+        },
+        {
+          "price": 650,
+          "value": 0.6,
+          "desc": "+0,6 Mobility"
+        }
+      ]
+    },
+    {
+      "id": "prog_uplink",
+      "type": "program",
+      "name": "Uplink",
+      "key": "B",
+      "icon": "prog_uplink",
+      "summary": "Kanalisiert und teleportiert dich zurück in die Basis.",
+      "tiers": [
+        {
+          "price": 300,
+          "channel": 3.6,
+          "cooldown": 55,
+          "cost": 0,
+          "interruptedByDamage": true,
+          "arrivalShield": 0,
+          "desc": "Kanalisiert 3,6 s und teleportiert in die Basis. Schaden unterbricht den Uplink."
+        },
+        {
+          "price": 450,
+          "channel": 3,
+          "cooldown": 45,
+          "cost": 0,
+          "interruptedByDamage": false,
+          "arrivalShield": 0,
+          "desc": "Kanalisiert 3,0 s. Schaden unterbricht den Uplink nicht mehr."
+        },
+        {
+          "price": 650,
+          "channel": 2.4,
+          "cooldown": 30,
+          "cost": 0,
+          "interruptedByDamage": false,
+          "arrivalShield": 150,
+          "desc": "Kanalisiert 2,4 s und gewährt bei Ankunft einen Schild."
+        }
+      ]
+    },
+    {
+      "id": "prog_bolt",
+      "type": "program",
+      "name": "Impulsbolzen",
+      "key": "Q",
+      "icon": "prog_bolt",
+      "summary": "Schleudert ein Geschoss mit Tech-Schaden.",
+      "tiers": [
+        {
+          "price": 450,
+          "damage": 85,
+          "cost": 18,
+          "cooldown": 4.5,
+          "range": 15,
+          "speed": 28,
+          "width": 0.7,
+          "pierce": 0,
+          "desc": "Geschoss mit 85 Tech-Schaden."
+        },
+        {
+          "price": 700,
+          "damage": 125,
+          "cost": 20,
+          "cooldown": 4,
+          "range": 15,
+          "speed": 28,
+          "width": 0.7,
+          "pierce": 2,
+          "desc": "125 Tech-Schaden, durchschlägt zwei Ziele."
+        },
+        {
+          "price": 1000,
+          "damage": 170,
+          "cost": 22,
+          "cooldown": 3.4,
+          "range": 15,
+          "speed": 30,
+          "width": 1,
+          "pierce": 99,
+          "desc": "170 Tech-Schaden, breiter und durchschlägt alles."
+        }
+      ]
+    },
+    {
+      "id": "prog_dash",
+      "type": "program",
+      "name": "Phasensprung",
+      "key": "W",
+      "icon": "prog_dash",
+      "summary": "Kurzer Vorstoß in Zielrichtung.",
+      "tiers": [
+        {
+          "price": 500,
+          "distance": 6.5,
+          "duration": 0.22,
+          "cost": 20,
+          "cooldown": 9,
+          "speedBoost": 0,
+          "boostTime": 0,
+          "desc": "Vorstoß über 6,5 m."
+        },
+        {
+          "price": 750,
+          "distance": 8,
+          "duration": 0.22,
+          "cost": 20,
+          "cooldown": 7.5,
+          "speedBoost": 0,
+          "boostTime": 0,
+          "desc": "Vorstoß über 8 m, kürzere Abklingzeit."
+        },
+        {
+          "price": 1000,
+          "distance": 9.5,
+          "duration": 0.22,
+          "cost": 18,
+          "cooldown": 6,
+          "speedBoost": 0.3,
+          "boostTime": 1.5,
+          "desc": "Vorstoß über 9,5 m und danach 1,5 s lang 30 % mehr Mobility."
+        }
+      ]
+    },
+    {
+      "id": "prog_shield",
+      "type": "program",
+      "name": "Schutzfeld",
+      "key": "E",
+      "icon": "prog_shield",
+      "summary": "Schild, der Schaden abfängt.",
+      "tiers": [
+        {
+          "price": 450,
+          "absorb": 130,
+          "duration": 3,
+          "cost": 24,
+          "cooldown": 12,
+          "healOnExpire": 0,
+          "desc": "Schild für 130 Schaden, 3 s lang."
+        },
+        {
+          "price": 700,
+          "absorb": 185,
+          "duration": 3.5,
+          "cost": 24,
+          "cooldown": 11,
+          "healOnExpire": 0,
+          "desc": "Schild für 185 Schaden, 3,5 s lang."
+        },
+        {
+          "price": 950,
+          "absorb": 250,
+          "duration": 4,
+          "cost": 24,
+          "cooldown": 10,
+          "healOnExpire": 45,
+          "desc": "Schild für 250 Schaden, 4 s lang, heilt danach 45 Integrity."
+        }
+      ]
+    },
+    {
+      "id": "prog_jam",
+      "type": "program",
+      "name": "Störsignal",
+      "key": "R",
+      "icon": "prog_jam",
+      "summary": "Verlangsamt und betäubt Gegner in einem Bereich.",
+      "tiers": [
+        {
+          "price": 550,
+          "radius": 3.2,
+          "range": 11,
+          "slow": 0.45,
+          "slowTime": 2.5,
+          "stun": 0,
+          "damage": 35,
+          "cost": 30,
+          "cooldown": 13,
+          "desc": "Bereich 3,2 m: 45 % Verlangsamung für 2,5 s und 35 Tech-Schaden."
+        },
+        {
+          "price": 800,
+          "radius": 3.2,
+          "range": 11,
+          "slow": 0.5,
+          "slowTime": 2.5,
+          "stun": 0.8,
+          "damage": 55,
+          "cost": 30,
+          "cooldown": 12,
+          "desc": "Zusätzlich 0,8 s Betäubung, 55 Tech-Schaden."
+        },
+        {
+          "price": 1100,
+          "radius": 3.8,
+          "range": 11,
+          "slow": 0.55,
+          "slowTime": 3,
+          "stun": 1.2,
+          "damage": 80,
+          "cost": 30,
+          "cooldown": 11,
+          "desc": "Bereich 3,8 m, 1,2 s Betäubung, 80 Tech-Schaden."
+        }
+      ]
+    },
+    {
+      "id": "prog_zone",
+      "type": "program",
+      "name": "Sengfeld",
+      "key": "F",
+      "icon": "prog_zone",
+      "summary": "Dauerhaftes Feld, das Gegner verbrennt.",
+      "tiers": [
+        {
+          "price": 600,
+          "radius": 3.4,
+          "range": 10,
+          "duration": 5,
+          "dps": 30,
+          "slow": 0,
+          "cost": 34,
+          "cooldown": 14,
+          "desc": "Feld 5 s lang, 30 Tech-Schaden pro Sekunde."
+        },
+        {
+          "price": 900,
+          "radius": 3.9,
+          "range": 10,
+          "duration": 6,
+          "dps": 40,
+          "slow": 0,
+          "cost": 34,
+          "cooldown": 13,
+          "desc": "Feld 6 s lang, 40 Tech-Schaden pro Sekunde."
+        },
+        {
+          "price": 1200,
+          "radius": 4.4,
+          "range": 10,
+          "duration": 7,
+          "dps": 52,
+          "slow": 0.2,
+          "cost": 34,
+          "cooldown": 12,
+          "desc": "Feld 7 s lang, 52 Tech-Schaden pro Sekunde, verlangsamt um 20 %."
+        }
+      ]
+    },
+    {
+      "id": "prog_lance",
+      "type": "program",
+      "name": "Override-Lanze",
+      "key": "C",
+      "icon": "prog_lance",
+      "summary": "Durchschlagender Strahl mit Override-Schaden.",
+      "tiers": [
+        {
+          "price": 2400,
+          "damage": 170,
+          "range": 17,
+          "width": 0.9,
+          "cost": 40,
+          "cooldown": 16,
+          "desc": "Strahl durch alle Gegner in gerader Linie: 170 Override-Schaden."
+        },
+        {
+          "price": 1400,
+          "damage": 250,
+          "range": 17,
+          "width": 1.2,
+          "cost": 40,
+          "cooldown": 13,
+          "desc": "250 Override-Schaden, breiterer Strahl."
+        }
+      ]
+    }
+  ]
+}
